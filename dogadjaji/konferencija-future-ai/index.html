@@ -7,8 +7,10 @@
 <link rel="icon" type="image/png" href="../../assets/images/favicon-youth-caucus.png">
 <link rel="apple-touch-icon" href="../../assets/images/webclip-youth-caucus.png">
 <meta name="description" content="Eksploracija i primeri uticaja veštačke inteligencije na budućnost, rad i prilike">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="Youth Caucus">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Konferencija Future&amp;AI | Youth Caucus">
 <meta property="og:description" content="Eksploracija i primeri uticaja veštačke inteligencije na budućnost, rad i prilike">
 <meta property="og:url" content="https://www.youthcaucus.rs/dogadjaji/konferencija-future-ai/">
@@ -17,9 +19,40 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Youth Caucus">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.youthcaucus.rs/dogadjaji/konferencija-future-ai/">
 <link rel="alternate" hreflang="sr" href="https://www.youthcaucus.rs/dogadjaji/konferencija-future-ai/">
 <link rel="alternate" hreflang="en" href="https://www.youthcaucus.rs/en/events/conference-future-ai/">
 <link rel="alternate" hreflang="x-default" href="https://www.youthcaucus.rs/dogadjaji/konferencija-future-ai/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Youth Caucus",
+          "item": "https://www.youthcaucus.rs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Događaji",
+          "item": "https://www.youthcaucus.rs/dogadjaji/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Konferencija Future&AI",
+          "item": "https://www.youthcaucus.rs/dogadjaji/konferencija-future-ai/"
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preload" href="../../assets/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/oswald-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -913,9 +946,9 @@
           </button>
         </li>
         <li class="yc-nav__lang-item">
-          <a class="yc-lang" href="../../en/events/conference-future-ai/" hreflang="en" lang="en" aria-label="English">
-            <img class="yc-lang__flag yc-lang__flag--sr" src="../../assets/images/sr.png" width="30" height="20" alt="">
-            <img class="yc-lang__flag yc-lang__flag--en" src="../../assets/images/en.png" width="30" height="20" alt="">
+          <a class="yc-lang" href="../../en/" hreflang="en" lang="en" aria-label="English">
+            <img class="yc-lang__flag yc-lang__flag--sr" src="../../assets/images/sr.webp" width="30" height="20" alt="">
+            <img class="yc-lang__flag yc-lang__flag--en" src="../../assets/images/en.webp" width="30" height="20" alt="">
           </a>
         </li>
       </ul>
@@ -961,7 +994,7 @@
         <div class="yc-bp-hero__photo">
           <div class="yc-gallery__slide is-active">
             <img src="images/konferencija-future-ai.webp"
-                 width="1200" height="1600" alt="" fetchpriority="high"
+                 width="1200" height="1600" alt="Bina konferencije Future &amp; AI pred početak programa, sa velikim ekranom i foteljama za panel" fetchpriority="high"
                  data-full="images/konferencija-future-ai.webp">
           </div>
           <button class="yc-gallery__open" type="button" aria-label="Otvori fotografiju">
@@ -989,15 +1022,15 @@
       <div class="yc-gallery__frame">
         <ul class="yc-gallery__slides">
               <li class="yc-gallery__slide is-active">
-                <img src="images/konferencija-future-ai-2.webp" width="1200" height="1600" alt="" loading="lazy"
+                <img src="images/konferencija-future-ai-2.webp" width="1200" height="1600" alt="Video obraćanje na velikom ekranu iznad bine konferencije Future &amp; AI" loading="lazy"
                      data-full="images/konferencija-future-ai-2.webp">
               </li>
               <li class="yc-gallery__slide" aria-hidden="true">
-                <img src="images/konferencija-future-ai-3.webp" width="1200" height="1600" alt="" loading="lazy"
+                <img src="images/konferencija-future-ai-3.webp" width="1200" height="1600" alt="Prezentacija o promeni trendova na ekranu konferencije Future &amp; AI" loading="lazy"
                      data-full="images/konferencija-future-ai-3.webp">
               </li>
               <li class="yc-gallery__slide" aria-hidden="true">
-                <img src="images/konferencija-future-ai-4.webp" width="1200" height="1600" alt="" loading="lazy"
+                <img src="images/konferencija-future-ai-4.webp" width="1200" height="1600" alt="Prezentacija o odlučivanju zasnovanom na podacima uz pomoć veštačke inteligencije, na konferenciji Future &amp; AI" loading="lazy"
                      data-full="images/konferencija-future-ai-4.webp">
               </li>
         </ul>
@@ -1290,6 +1323,7 @@
       lbImg.classList.add('is-loading');
       lbImg.onload = function () { lbImg.classList.remove('is-loading'); };
       lbImg.src = src;
+      lbImg.alt = current.slides[current.index].querySelector('img').alt;
     }
     function lbGo(d) {
       if (!current || current.slides.length < 2) return;

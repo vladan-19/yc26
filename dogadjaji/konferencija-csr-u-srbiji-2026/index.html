@@ -7,8 +7,10 @@
 <link rel="icon" type="image/png" href="../../assets/images/favicon-youth-caucus.png">
 <link rel="apple-touch-icon" href="../../assets/images/webclip-youth-caucus.png">
 <meta name="description" content="Konferencija o društveno odgovornom poslovanju i ulogama u CSR inicijativama">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="Youth Caucus">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Konferencija „CSR u Srbiji 2026” | Youth Caucus">
 <meta property="og:description" content="Konferencija o društveno odgovornom poslovanju i ulogama u CSR inicijativama">
 <meta property="og:url" content="https://www.youthcaucus.rs/dogadjaji/konferencija-csr-u-srbiji-2026/">
@@ -17,9 +19,40 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Youth Caucus">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.youthcaucus.rs/dogadjaji/konferencija-csr-u-srbiji-2026/">
 <link rel="alternate" hreflang="sr" href="https://www.youthcaucus.rs/dogadjaji/konferencija-csr-u-srbiji-2026/">
 <link rel="alternate" hreflang="en" href="https://www.youthcaucus.rs/en/events/csr-in-serbia-2026-conference/">
 <link rel="alternate" hreflang="x-default" href="https://www.youthcaucus.rs/dogadjaji/konferencija-csr-u-srbiji-2026/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Youth Caucus",
+          "item": "https://www.youthcaucus.rs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Događaji",
+          "item": "https://www.youthcaucus.rs/dogadjaji/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Konferencija „CSR u Srbiji 2026”",
+          "item": "https://www.youthcaucus.rs/dogadjaji/konferencija-csr-u-srbiji-2026/"
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preload" href="../../assets/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/oswald-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -913,9 +946,9 @@
           </button>
         </li>
         <li class="yc-nav__lang-item">
-          <a class="yc-lang" href="../../en/events/csr-in-serbia-2026-conference/" hreflang="en" lang="en" aria-label="English">
-            <img class="yc-lang__flag yc-lang__flag--sr" src="../../assets/images/sr.png" width="30" height="20" alt="">
-            <img class="yc-lang__flag yc-lang__flag--en" src="../../assets/images/en.png" width="30" height="20" alt="">
+          <a class="yc-lang" href="../../en/" hreflang="en" lang="en" aria-label="English">
+            <img class="yc-lang__flag yc-lang__flag--sr" src="../../assets/images/sr.webp" width="30" height="20" alt="">
+            <img class="yc-lang__flag yc-lang__flag--en" src="../../assets/images/en.webp" width="30" height="20" alt="">
           </a>
         </li>
       </ul>
@@ -961,7 +994,7 @@
         <div class="yc-bp-hero__photo">
           <div class="yc-gallery__slide is-active">
             <img src="images/konferencija-csr-u-srbiji-2026-1.webp"
-                 width="1290" height="1308" alt="" fetchpriority="high"
+                 width="1290" height="1308" alt="Publika prati izlaganje na konferenciji CSR u Srbiji 2026" fetchpriority="high"
                  data-full="images/konferencija-csr-u-srbiji-2026-1.webp">
           </div>
           <button class="yc-gallery__open" type="button" aria-label="Otvori fotografiju">
@@ -989,7 +1022,7 @@
       <div class="yc-gallery__frame">
         <ul class="yc-gallery__slides">
               <li class="yc-gallery__slide is-active">
-                <img src="images/konferencija-csr-u-srbiji-2026-1.webp" width="1290" height="1308" alt="" loading="lazy"
+                <img src="images/konferencija-csr-u-srbiji-2026-1.webp" width="1290" height="1308" alt="Publika prati izlaganje na konferenciji CSR u Srbiji 2026" loading="lazy"
                      data-full="images/konferencija-csr-u-srbiji-2026-1.webp">
               </li>
         </ul>
@@ -1281,6 +1314,7 @@
       lbImg.classList.add('is-loading');
       lbImg.onload = function () { lbImg.classList.remove('is-loading'); };
       lbImg.src = src;
+      lbImg.alt = current.slides[current.index].querySelector('img').alt;
     }
     function lbGo(d) {
       if (!current || current.slides.length < 2) return;

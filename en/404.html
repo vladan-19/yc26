@@ -3,16 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>
-  /* 404 se prikazuje na bilo kojoj adresi, pa putanje idu od korena sajta.
-     Na GitHub Pages (korisnik.github.io/repo/) koren sajta je /repo/, inače /. */
-  (function () {
-    var seg = location.pathname.split('/')[1] || '';
-    var base = /\.github\.io$/.test(location.hostname) && seg ? '/' + seg + '/' : '/';
-    window.YC_BASE = base;
-    document.write('<base href="' + base + '">');
-  })();
-</script>
+<base href="/">
 <title>404 | Page Not Found | Youth Caucus</title>
 <link rel="icon" type="image/png" href="assets/images/favicon-youth-caucus.png">
 <link rel="apple-touch-icon" href="assets/images/webclip-youth-caucus.png">
@@ -580,8 +571,8 @@
         </li>
         <li class="yc-nav__lang-item">
           <a class="yc-lang" href="./" hreflang="sr" lang="sr-Latn" aria-label="Srpski">
-            <img class="yc-lang__flag yc-lang__flag--en" src="assets/images/en.png" width="30" height="20" alt="">
-            <img class="yc-lang__flag yc-lang__flag--sr" src="assets/images/sr.png" width="30" height="20" alt="">
+            <img class="yc-lang__flag yc-lang__flag--en" src="assets/images/en.webp" width="30" height="20" alt="">
+            <img class="yc-lang__flag yc-lang__flag--sr" src="assets/images/sr.webp" width="30" height="20" alt="">
           </a>
         </li>
       </ul>

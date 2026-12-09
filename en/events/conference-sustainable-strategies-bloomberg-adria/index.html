@@ -7,8 +7,10 @@
 <link rel="icon" type="image/png" href="../../../assets/images/favicon-youth-caucus.png">
 <link rel="apple-touch-icon" href="../../../assets/images/webclip-youth-caucus.png">
 <meta name="description" content="A high-level discussion on sustainability strategies with regional and global business leaders">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="Youth Caucus">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="sr_RS">
 <meta property="og:title" content="Conference Sustainable Strategies - Bloomberg Adria | Youth Caucus">
 <meta property="og:description" content="A high-level discussion on sustainability strategies with regional and global business leaders">
 <meta property="og:url" content="https://www.youthcaucus.rs/en/events/conference-sustainable-strategies-bloomberg-adria/">
@@ -17,9 +19,40 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Youth Caucus">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.youthcaucus.rs/en/events/conference-sustainable-strategies-bloomberg-adria/">
 <link rel="alternate" hreflang="sr" href="https://www.youthcaucus.rs/dogadjaji/konferencija-sustainable-strategies-bloomberg-adria/">
 <link rel="alternate" hreflang="en" href="https://www.youthcaucus.rs/en/events/conference-sustainable-strategies-bloomberg-adria/">
 <link rel="alternate" hreflang="x-default" href="https://www.youthcaucus.rs/dogadjaji/konferencija-sustainable-strategies-bloomberg-adria/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Youth Caucus",
+          "item": "https://www.youthcaucus.rs/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Events",
+          "item": "https://www.youthcaucus.rs/en/events/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Conference Sustainable Strategies - Bloomberg Adria",
+          "item": "https://www.youthcaucus.rs/en/events/conference-sustainable-strategies-bloomberg-adria/"
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preload" href="../../../assets/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../../assets/fonts/oswald-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -913,9 +946,9 @@
           </button>
         </li>
         <li class="yc-nav__lang-item">
-          <a class="yc-lang" href="../../../dogadjaji/konferencija-sustainable-strategies-bloomberg-adria/" hreflang="sr" lang="sr-Latn" aria-label="Srpski">
-            <img class="yc-lang__flag yc-lang__flag--en" src="../../../assets/images/en.png" width="30" height="20" alt="">
-            <img class="yc-lang__flag yc-lang__flag--sr" src="../../../assets/images/sr.png" width="30" height="20" alt="">
+          <a class="yc-lang" href="../../../" hreflang="sr" lang="sr-Latn" aria-label="Srpski">
+            <img class="yc-lang__flag yc-lang__flag--en" src="../../../assets/images/en.webp" width="30" height="20" alt="">
+            <img class="yc-lang__flag yc-lang__flag--sr" src="../../../assets/images/sr.webp" width="30" height="20" alt="">
           </a>
         </li>
       </ul>
@@ -961,7 +994,7 @@
         <div class="yc-bp-hero__photo">
           <div class="yc-gallery__slide is-active">
             <img src="../../../dogadjaji/konferencija-sustainable-strategies-bloomberg-adria/images/konferencija-sustainable-strategies-bloomberg-adria.webp"
-                 width="1200" height="1600" alt="" fetchpriority="high"
+                 width="1200" height="1600" alt="A presentation with a chart on the big screen during the Bloomberg Adria Sustainable Strategies conference" fetchpriority="high"
                  data-full="../../../dogadjaji/konferencija-sustainable-strategies-bloomberg-adria/images/konferencija-sustainable-strategies-bloomberg-adria.webp">
           </div>
           <button class="yc-gallery__open" type="button" aria-label="Open photo">
@@ -989,7 +1022,7 @@
       <div class="yc-gallery__frame">
         <ul class="yc-gallery__slides">
               <li class="yc-gallery__slide is-active">
-                <img src="../../../dogadjaji/konferencija-sustainable-strategies-bloomberg-adria/images/konferencija-sustainable-strategies-bloomberg-adria-2.webp" width="1200" height="1600" alt="" loading="lazy"
+                <img src="../../../dogadjaji/konferencija-sustainable-strategies-bloomberg-adria/images/konferencija-sustainable-strategies-bloomberg-adria-2.webp" width="1200" height="1600" alt="The audience at the Metropol Palace hotel following Malin Berge&#x27;s keynote speech at the Sustainable Strategies conference" loading="lazy"
                      data-full="../../../dogadjaji/konferencija-sustainable-strategies-bloomberg-adria/images/konferencija-sustainable-strategies-bloomberg-adria-2.webp">
               </li>
         </ul>
@@ -1281,6 +1314,7 @@
       lbImg.classList.add('is-loading');
       lbImg.onload = function () { lbImg.classList.remove('is-loading'); };
       lbImg.src = src;
+      lbImg.alt = current.slides[current.index].querySelector('img').alt;
     }
     function lbGo(d) {
       if (!current || current.slides.length < 2) return;

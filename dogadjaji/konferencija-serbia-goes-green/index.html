@@ -7,8 +7,10 @@
 <link rel="icon" type="image/png" href="../../assets/images/favicon-youth-caucus.png">
 <link rel="apple-touch-icon" href="../../assets/images/webclip-youth-caucus.png">
 <meta name="description" content="Konferencija o zelenim politikama i održivom razvoju za aktivno i ekološki svesno društvo">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="Youth Caucus">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Konferencija Serbia Goes Green | Youth Caucus">
 <meta property="og:description" content="Konferencija o zelenim politikama i održivom razvoju za aktivno i ekološki svesno društvo">
 <meta property="og:url" content="https://www.youthcaucus.rs/dogadjaji/konferencija-serbia-goes-green/">
@@ -17,9 +19,40 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Youth Caucus">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.youthcaucus.rs/dogadjaji/konferencija-serbia-goes-green/">
 <link rel="alternate" hreflang="sr" href="https://www.youthcaucus.rs/dogadjaji/konferencija-serbia-goes-green/">
 <link rel="alternate" hreflang="en" href="https://www.youthcaucus.rs/en/events/conference-serbia-goes-green/">
 <link rel="alternate" hreflang="x-default" href="https://www.youthcaucus.rs/dogadjaji/konferencija-serbia-goes-green/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Youth Caucus",
+          "item": "https://www.youthcaucus.rs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Događaji",
+          "item": "https://www.youthcaucus.rs/dogadjaji/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Konferencija Serbia Goes Green",
+          "item": "https://www.youthcaucus.rs/dogadjaji/konferencija-serbia-goes-green/"
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preload" href="../../assets/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/oswald-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -913,9 +946,9 @@
           </button>
         </li>
         <li class="yc-nav__lang-item">
-          <a class="yc-lang" href="../../en/events/conference-serbia-goes-green/" hreflang="en" lang="en" aria-label="English">
-            <img class="yc-lang__flag yc-lang__flag--sr" src="../../assets/images/sr.png" width="30" height="20" alt="">
-            <img class="yc-lang__flag yc-lang__flag--en" src="../../assets/images/en.png" width="30" height="20" alt="">
+          <a class="yc-lang" href="../../en/" hreflang="en" lang="en" aria-label="English">
+            <img class="yc-lang__flag yc-lang__flag--sr" src="../../assets/images/sr.webp" width="30" height="20" alt="">
+            <img class="yc-lang__flag yc-lang__flag--en" src="../../assets/images/en.webp" width="30" height="20" alt="">
           </a>
         </li>
       </ul>
@@ -961,7 +994,7 @@
         <div class="yc-bp-hero__photo">
           <div class="yc-gallery__slide is-active">
             <img src="images/konferencija-serbia-goes-green.webp"
-                 width="1290" height="1142" alt="" fetchpriority="high"
+                 width="1290" height="1142" alt="Sala tokom izlaganja Nenada Ivaniševića na konferenciji Serbia Goes Green" fetchpriority="high"
                  data-full="images/konferencija-serbia-goes-green.webp">
           </div>
           <button class="yc-gallery__open" type="button" aria-label="Otvori fotografiju">
@@ -990,15 +1023,15 @@
       <div class="yc-gallery__frame">
         <ul class="yc-gallery__slides">
               <li class="yc-gallery__slide is-active">
-                <img src="images/konferencija-serbia-goes-green-2.webp.webp" width="1290" height="1142" alt="" loading="lazy"
+                <img src="images/konferencija-serbia-goes-green-2.webp.webp" width="1290" height="1142" alt="Učesnici i novinari u sali tokom konferencije Serbia Goes Green" loading="lazy"
                      data-full="images/konferencija-serbia-goes-green-2.webp.webp">
               </li>
               <li class="yc-gallery__slide" aria-hidden="true">
-                <img src="images/konferencija-serbia-goes-green-3.webp.webp" width="1290" height="836" alt="" loading="lazy"
+                <img src="images/konferencija-serbia-goes-green-3.webp.webp" width="1290" height="836" alt="Govornica za govornicom na konferenciji Serbia Goes Green, ispred zastava Srbije i Privredne komore Srbije" loading="lazy"
                      data-full="images/konferencija-serbia-goes-green-3.webp.webp">
               </li>
               <li class="yc-gallery__slide" aria-hidden="true">
-                <img src="images/konferencija-serbia-goes-green-4.webp" width="1108" height="1246" alt="" loading="lazy"
+                <img src="images/konferencija-serbia-goes-green-4.webp" width="1108" height="1246" alt="Govornik se obraća učesnicima konferencije Serbia Goes Green" loading="lazy"
                      data-full="images/konferencija-serbia-goes-green-4.webp">
               </li>
         </ul>
@@ -1291,6 +1324,7 @@
       lbImg.classList.add('is-loading');
       lbImg.onload = function () { lbImg.classList.remove('is-loading'); };
       lbImg.src = src;
+      lbImg.alt = current.slides[current.index].querySelector('img').alt;
     }
     function lbGo(d) {
       if (!current || current.slides.length < 2) return;
