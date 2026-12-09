@@ -3,16 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<base href="/">
+<script>
+  /* 404 se prikazuje na bilo kojoj adresi, pa putanje idu od korena sajta.
+     Na GitHub Pages (korisnik.github.io/repo/) koren sajta je /repo/, inače /. */
+  (function () {
+    var seg = location.pathname.split('/')[1] || '';
+    var base = /\.github\.io$/.test(location.hostname) && seg ? '/' + seg + '/' : '/';
+    window.YC_BASE = base;
+    document.write('<base href="' + base + '">');
+  })();
+</script>
 <script>
   /* hosting koji ima samo jednu 404 stranicu (npr. GitHub Pages): za adrese pod /en/ prikaži englesku */
   (function () {
-    var rest = location.pathname.slice(1);
+    var rest = location.pathname.slice(window.YC_BASE.length);
     if (!/^en(\/|$)/.test(rest) || !window.fetch) return;
     var root = document.documentElement;
     root.style.visibility = 'hidden';
     var show = function () { root.style.visibility = ''; };
-    fetch('/en/404.html').then(function (r) {
+    fetch(window.YC_BASE + 'en/404.html').then(function (r) {
       if (!r.ok) throw 0;
       return r.text();
     }).then(function (html) {

@@ -3,7 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<base href="/">
+<script>
+  /* 404 se prikazuje na bilo kojoj adresi, pa putanje idu od korena sajta.
+     Na GitHub Pages (korisnik.github.io/repo/) koren sajta je /repo/, inače /. */
+  (function () {
+    var seg = location.pathname.split('/')[1] || '';
+    var base = /\.github\.io$/.test(location.hostname) && seg ? '/' + seg + '/' : '/';
+    window.YC_BASE = base;
+    document.write('<base href="' + base + '">');
+  })();
+</script>
 <title>404 | Page Not Found | Youth Caucus</title>
 <link rel="icon" type="image/png" href="assets/images/favicon-youth-caucus.png">
 <link rel="apple-touch-icon" href="assets/images/webclip-youth-caucus.png">
