@@ -1,0 +1,17 @@
+# 404 stranica (engleska je podešena u en/.htaccess)
+ErrorDocument 404 /404.html
+
+# Bez listanja sadržaja foldera
+Options -Indexes
+
+RewriteEngine On
+
+# .git i ostali skriveni fajlovi nisu javni (.well-known mora da ostane zbog SSL-a)
+RewriteRule (^|/)\.(?!well-known(/|$)) - [F,L]
+
+# Uvek https://www.youthcaucus.rs
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{HTTP_HOST} ^youthcaucus\.rs$ [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP_HOST} ^(www\.)?youthcaucus\.rs$ [NC]
+RewriteRule ^ https://www.youthcaucus.rs%{REQUEST_URI} [R=301,L]
